@@ -1,8 +1,8 @@
 # Shape Fitting plugin for SketchUp
 
-Shape Fitting plugin fits a Quadrilateral (Quad) polygon within the given input polygon. The idea behind this plugin stems from the need to have 4-sides polygon - quad, for the input of another plugin - [Park Generator](https://extensions.sketchup.com/en/content/park-generator) - in the cases where the _Grid_ input rule is invoked. Shall be added that plugin is not named "Quad Fitting" since in the future it may not be limited to quads only :).
+Shape Fitting plugin fits a Quadrilateral (Quad) polygon to the given input polygon. The idea for this plugin comes from the use of another - [Park Generator](https://extensions.sketchup.com/en/content/park-generator), which expects a quad as an input region for when a the Grid rule is invoked.
 
-Currently the only method is employed for quad detection is that, which generates of Minimal Box/Rectangle, also known as OBB - Oriented Bounding Box. A couple of libraries have been tested, but only one works consistently - [GTE](http://www.geometrictools.com/).
+Currently a quad is generated using one method only that computes the Oriented Bounding Box (OBB) or Minimal Rectangle. It is based on [GTE](http://www.geometrictools.com/) library.
 
 The results of the SketchUp plugin:
 ![OBB for multipoint polygons](http://www.michaelvasiljevs.com/pictures/results/gte-min_rectangle-multipoints.png)
